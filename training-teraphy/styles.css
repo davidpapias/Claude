@@ -122,13 +122,24 @@ a { color: inherit; }
 .hero__lede { margin-top: var(--s3); max-width: 34rem; font-size: 1.125rem; color: #e3f1f9; }
 .hero__actions { display: flex; flex-wrap: wrap; gap: .75rem; margin-top: var(--s4); }
 
-.hero__visual { position: relative; justify-self: center; width: min(100%, 26rem); }
+.hero__visual {
+  position: relative; justify-self: center;
+  width: min(100%, 26rem);
+  display: flex; justify-content: center;
+  padding-top: var(--s3);
+}
+/* Soft panel from the flyer's slanted frame, so the cut-out portrait stands on something */
+.hero__visual::before {
+  content: ""; position: absolute; z-index: 0;
+  inset: 12% 6% 0 10%;
+  background: linear-gradient(180deg, rgba(255, 255, 255, .2), rgba(255, 255, 255, .06));
+  clip-path: polygon(14% 0, 100% 0, 86% 100%, 0 100%);
+}
 .hero__photo {
   position: relative; z-index: 1;
-  aspect-ratio: 4 / 5;
-  object-fit: cover;
-  object-position: 50% 20%;
-  clip-path: polygon(14% 0, 100% 0, 86% 100%, 0 100%);
+  width: auto;
+  height: clamp(26rem, 58vw, 38rem);
+  filter: drop-shadow(0 22px 28px rgba(14, 59, 92, .45));
 }
 .hero__badge {
   position: absolute; z-index: 2; left: 0; bottom: var(--s3);
