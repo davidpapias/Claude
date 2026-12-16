@@ -7,7 +7,10 @@ Revisado el 16 de diciembre de 2026, sin iniciar sesión en Facebook, Instagram 
 | Dato | Valor | Fuente |
 |---|---|---|
 | Nombre en Google | Barre Physique Studio | Google Maps |
-| Calificación | 4,8 estrellas | Google Maps |
+| Calificación | 4,8 estrellas, 42 opiniones (casi todas de 5) | Google Maps (capturas del cliente) |
+| Opiniones en la página | Deli Alexandra GB, Andrea Azamar, Valeria Sahagun, Viridiana Camacho Espinosa, Marisol Villarreal (todas de 5 estrellas) | Google Maps (capturas del cliente) |
+| Maestros | Rosy, David y Eduardo | Opiniones de Google |
+| Otras clases | Jazz (una opinión de hace 10 meses dice que los jueves a las 6:15 pm); venden té tailandés | Opiniones y resumen de Google |
 | Categoría | Programa de acondicionamiento físico | Google Maps |
 | Dirección | Av. Alemania 1602, Moderna, 44190 Guadalajara, Jal. | Google Maps, Instagram, Facebook |
 | Plus Code | MJ8Q+39 Guadalajara | Google Maps |
@@ -26,7 +29,7 @@ Revisado el 16 de diciembre de 2026, sin iniciar sesión en Facebook, Instagram 
 
 ## Pendiente: lo tiene que dar el estudio
 
-1. **Opiniones de Google.** Sin iniciar sesión, Google Maps muestra una vista limitada y no aparecen las opiniones. Copia las de 4 y 5 estrellas en `contenido.js`, en la lista `opiniones`. Mientras tanto, la página muestra el 4.8 y un botón a Google.
+1. **Más opiniones (opcional).** Ya hay 5 en la página. Para agregar más, cópialas en `contenido.js`, en la lista `opiniones`. Las de Valeria y Viridiana venían cortadas ("Más") y terminan en la última frase completa.
 2. **Horario completo de la semana.** Google solo mostró el miércoles. Wellhub publica otro horario: lunes a viernes de 6:30 a 18:30 y sábado de 8:15 a 9:15. Hay que confirmar cuál es el correcto. La página muestra los dos bloques de Google y pide confirmar por WhatsApp.
 3. **Videos.** Instagram pide iniciar sesión para ver publicaciones y reels. Pon los .mp4 en `assets/video/` y agrégalos a la lista `videos` de `contenido.js`. Mientras tanto, la página enlaza a Instagram.
 4. **Fotos en alta resolución.** Facebook solo dejó bajar miniaturas de 206 px, más la portada y la foto de Google. Conviene cambiar `ballet-nina.webp`, `comunidad.webp`, `clase-pelotas.webp` y `clase-estiramiento.webp` por fotos originales.
