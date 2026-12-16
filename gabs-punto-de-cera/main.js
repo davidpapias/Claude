@@ -2,8 +2,13 @@
   var C = window.GABS, $ = function (s, r) { return (r || document).querySelector(s); };
   var wa = function (txt) { return "https://wa.me/" + C.whatsapp + "?text=" + encodeURIComponent(txt); };
 
+  // Sin número configurado: se ocultan WhatsApp, llamar y el formulario
+  if (!C.whatsapp) {
+    document.querySelectorAll("[data-wa],#llamar,#llamar-dock,.dock,#reserva,a[href='#reserva']").forEach(function (e) { e.hidden = true; e.style.display = "none"; });
+    document.querySelectorAll(".link[data-wa]").forEach(function (e) { e.style.display = "none"; });
+  }
   document.querySelectorAll("[data-wa]").forEach(function (a) { a.href = wa(a.getAttribute("data-wa")); a.target = "_blank"; a.rel = "noopener"; });
-  var tel = "tel:" + C.telefono.replace(/[^+\d]/g, "");
+  var tel = "tel:" + (C.telefono || "").replace(/[^+\d]/g, "");
   ["llamar", "llamar-dock"].forEach(function (id) { var e = document.getElementById(id); if (e) e.href = tel; });
   $("#como-llegar").href = C.mapsUrl; $("#leer-todas").href = C.mapsUrl; $("#ig").href = C.instagram;
 

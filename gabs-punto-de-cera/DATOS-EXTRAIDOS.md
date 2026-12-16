@@ -9,6 +9,6 @@
 | Servicios | Cera (bikini, brasileña, facial, cuerpo completo) y láser | Fresha, reseñas y videos de Instagram |
 | Instagram | @gabspuntodep | Enlace del usuario |
 | Place ID de Maps | ChIJkWmObpWtKIQREXJ4pRClHQU | Fresha |
-| Teléfono / WhatsApp | +52 33 1338 7849 | **Solo Fresha. Confirmar con Gaby.** Se cambia en `contenido.js` |
+| Teléfono / WhatsApp | Pendiente (el usuario lo dará) | — |
 
 Fotos (2) y videos (3) los envió el usuario desde el Instagram. Precios, paquetes y sesiones de láser no son públicos: la página manda a WhatsApp.

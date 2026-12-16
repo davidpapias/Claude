@@ -1,8 +1,9 @@
 // Todo lo que cambia con el tiempo vive aquí: teléfono, reseñas y videos.
 window.GABS = {
-  // ⚠ Número tomado de la ficha pública de Fresha. Confirmar con Gaby antes de publicar.
-  whatsapp: "523313387849",
-  telefono: "+52 33 1338 7849",
+  // Pendiente: poner aquí el WhatsApp de Gaby (formato 52 + 10 dígitos, ej. "5233XXXXXXXX").
+  // Mientras esté vacío, la página oculta los botones de WhatsApp, llamar y el formulario.
+  whatsapp: "",
+  telefono: "",
   mapsUrl: "https://www.google.com/maps/place/?q=place_id:ChIJkWmObpWtKIQREXJ4pRClHQU",
   instagram: "https://www.instagram.com/gabspuntodep/",
   rating: "4.9",
